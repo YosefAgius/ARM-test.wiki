@@ -9,7 +9,7 @@ DAPLink (Debug Access Port Link) is a versatile solution that allows rapid devel
 * Cortex Micro-Controller Software Interface Standard - Debug Access Port (CMSIS-DAP) based debugging
 * easy interaction with the target over Virtual-COM-Port based Universal Asynchronous Receiver-Transmitter (UART)
 
-More features are planned and will roll out gradually as the project constantly evolves and matures. The development of DAPLink is coordinated by ARM, supported by numerous hardware vendors and the open-source community around the world. DAPLink supersedes the [CMSIS-DAP](https://os.mbed.com/handbook/CMSIS-DAP "Mbed CMSIS-DAP interface firmware") project. You are free to innovate, create and contribute. Enjoy!
+More features are planned and will roll out gradually as the project constantly evolves and matures. The development of DAPLink is coordinated by [ARM](https://www.arm.com/), supported by numerous hardware vendors and the open-source community around the world. DAPLink supersedes the [CMSIS-DAP](https://os.mbed.com/handbook/CMSIS-DAP "Mbed CMSIS-DAP interface firmware") project. You are free to innovate, create and contribute. Enjoy!
 
 The official DAPLink Project Website and GitHub Repository is located at 
 [DAPLink](https://github.com/mbedmicro/DAPLink).
