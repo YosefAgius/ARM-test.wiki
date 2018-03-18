@@ -18,20 +18,26 @@ The official DAPLink Project Website and GitHub Repository is located at
 
 DAPLink is a platform-independent firmware project created for advanced and rapid development of an ARM-based embedded systems. DAPLink firmware is often featured on development boards, residing in a tiny circuit for USB flashing and debugging. Developers can also create their onw boards because DAPLink can be cross-compiled to run on a different ARM MCU chips. In any case, DAPLink is your best friend when it comes to efficient embedded system development.
 
-The DAPLink debug board connects to any PC over a standard USB port. At the same time it also connects to the target CPU using a dedicated Hardware Interface Circuit (HIC) physical connection. The HIC connection provides Joint Test Action Group (JTAG) or Serial Wire Debug (SWD), UART and other signals 
-necessary for various development tasks such as memory programming, internal access or debugging.
+The DAPLink debug board connects to any PC using a standard USB port. At the same time it also connects to the target CPU using a dedicated Hardware Interface Circuit (HIC) physical connection. The HIC connection provides Joint Test Action Group (JTAG) or Serial Wire Debug (SWD), UART and other signals necessary for various development tasks such as memory programming, internal access or debugging.
 
-DAPLink has adopted industry standards to bring users a painless out of the box experience. With a single USB connection, it provides several virtual function-specific devices, which you can use all at the same time:
-* **USB MSC** or **UMS** provides firmware flashing, from a computer to USB-Disk like copy, with a single file drag&drop operation.
-* **USB CDC** provides logging, tracing, or terminal interaction with Target MCU UART over USB Virtual-COM-Port.
-* **USB HID** provides debugging in accordance to CMSIS-DAP standard.
+DAPLink has adopted industry standards to bring users a painless out of the box experience. With a single USB connection, it provides several virtual functions which can be utilized simulataneously:
 
-There are different Host Tools / IDE / SDK that allows you to work with favorite ARM CPU using DAPLink from your Personal Computer. It is not only possible to upload new firmware to a target board with a simple file copy-paste, but you can also talk over terminal with the board, or search for bugs and improvements using live debug session tracing step by step source code and/or assembly execution on a remote electronic board just as it was local software. In case you did not choose your favorite SDK yet please consider:
+* **USB Mass Storage Class (MSC)** or **USB Mass Storage (UMS)** provides firmware flashing from a PC to a USB thumb drive  with a single file drag and drop operation.
+* **USB Communication Device Class (CDC)** provides logging, tracing, or terminal interaction with the target MCU UART over USB Virtual-COM-Port.
+* **USB Human Interface Device Class (HID)** provides debugging in accordance with the CMSIS-DAP standard.
 
-* ARM mbedOS SDK+IDE (Free both Online and Offline).
-* Keil uVision IDE (Commercial).
-* IAR Embedded Workbench IDE (Commercial).
-* GNU/BSD Free-and-Open-Source-Software utilities (Eclipse, pyOCD, GNU ARM Embedded Toolchain, etc).
+There are different host tools / Integrated Developers Environment (IDE) / SDK that allow users to work with their favorite ARM CPU using DAPLink and a PC. It is possible to:
+
+* upload new firmware to a target board with a simple file drag and drop
+* users can interact with the board through the PC connection
+* search for bugs and improvements using live debug sessions to trace source code step by step from assembly to execution on a remote electronic board
+
+There are several HID toolchains worth considering:
+
+* ARM Mbed OS SDK+IDE (Free both Online and Offline)
+* Keil uVision IDE (Commercial)
+* IAR Embedded Workbench IDE (Commercial)
+* GNU/BSD free and open-source software utilities (Eclipse, pyOCD, GNU ARM Embedded Toolchain, etc.)
 
 ## Architecture
 
