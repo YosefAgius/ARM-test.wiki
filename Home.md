@@ -26,7 +26,7 @@ DAPLink has adopted industry standards to bring users a painless out of the box 
 * **USB Communication Device Class (CDC)** provides logging, tracing or computer interaction with the target MCU UART over a USB Virtual-COM-Port.
 * **USB Human Interface Device Class (HID)** provides debugging in accordance with the CMSIS-DAP standard.
 
-There are different host tools, Integrated Developers Environment (IDE), SDK that allow users to work with their favorite ARM Mbed enabled board using DAPLink and a computer. It is possible to:
+There are different host tools, Integrated Developers Environment (IDE) and SDK that allow users to work with their favorite ARM Mbed enabled board using DAPLink and a computer. It is possible to:
 
 * upload new firmware to a target board with a simple file drag and drop
 * users can interact with the board through the computer connection
