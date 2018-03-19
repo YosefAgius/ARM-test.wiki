@@ -1,9 +1,13 @@
-Panasonic Lumix Camera
-Connecting to your PC (Windows XP, Windows Vista and Windows 7)
-General
+# Panasonic Lumix Camera
+
+## Connecting to your PC (Windows XP, Windows Vista and Windows 7)
+
+### General
+
 There are two methods you can use to transfer pictures (or videos) from your camera to your PC:
-1.	You can connect your camera to your PC using the included USB cable. 
-2.	You can remove the SD card from your camera and insert it into your PC’s SD card reader.
+
+1. You can connect your camera to your PC using the included USB cable. 
+2. You can remove the SD card from your camera and insert it into your PC’s SD card reader.
 Method 1 – Using the included USB cable
 To connect your camera to your PC using the included USB cable, proceed as follows:
 1.	Place the camera onto a clean non-abrasive surface with the LCD monitor facing up towards you.
