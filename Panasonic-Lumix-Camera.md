@@ -17,7 +17,7 @@ To connect your camera to your PC using the included USB cable, proceed as follo
 3.	Open the small AV OUT/DIGITAL port hinged cover on the lower right side of the camera.
 4.	Turn the PC on.
 
-** CAUTION : Using USB cables other than the one supplied can cause malfunction. Only use the supplied USB cable.
+**CAUTION : Using USB cables other than the one supplied can cause malfunction. Only use the supplied USB cable.
 Care must be taken when inserting and removing the cable connectors. Always plug the connectors straight in or straight out. The connectors can become damaged if inserted or removed at angles.**
 
 5.	Connect the USB cable to the PC and the camera AV OUT/DIGITAL port taking care to align the marks.
