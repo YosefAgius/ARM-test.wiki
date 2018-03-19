@@ -27,36 +27,43 @@ Care must be taken when inserting and removing the cable connectors. Always plug
 9.	Select the drive representing your camera.
 10.	Select the “DCIM” folder to access the SD card in the camera containing your photos and videos.
 11.	Select the folder containing the photos or videos you wish to transfer to your PC.
-NOTE
-The camera will store each photo/video session in a folder with the date of the session as the folder title for easy identification.
+
+**NOTE : The camera will store each photo/video session in a folder with the date of the session as the folder title for easy identification.**
+
 12.	Drag and drop photos/videos to the desired location(s) on your PC.
 13.	When you are finished transferring your photos/videos, right click the drive representing your camera and select “Eject” from the menu.
 14.	Unplug the USB cable from the PC and the camera.
 15.	Close the AV OUT/DIGITAL hinged cover.
 16.	Turn the camera off using the ON/OFF button.
-Method 2 – Using the removable SD Card
+
+### Method 2 – Using the removable SD Card
+
 To transfer photos/videos directly from the camera’s removable SD card to your PC, proceed as follows:
 1.	Place the camera onto a clean non-abrasive surface with the LCD monitor facing up towards you.
-CAUTION
-Removing the SD card before the “LUMIX” logo on the LCD monitor has cleared may cause the camera to malfunction and the SD card itself may be damaged.
+
+**CAUTION : Removing the SD card before the “LUMIX” logo on the LCD monitor has cleared may cause the camera to malfunction and the SD card itself may be damaged.**
+
 2.	Ensure that the camera is turned off and “LUMIX” logo on the LCD monitor has cleared.
-NOTE
-The MEMORY CARD/BATTERY door is located on the right side of the bottom edge of the camera.
+
+**NOTE : The MEMORY CARD/BATTERY door is located on the right side of the bottom edge of the camera.**
+
 3.	Slide the MEMORY CARD/BATTERY door release lever in the “OPEN” direction as indicated by the arrow.
 4.	Open the MEMORY CARD/BATTERY door.
 5.	Gently push the card in until the spring latch clicks and the SD card pops out slightly.
 6.	Slowly withdraw the SD card from the camera.
 7.	Turn your PC on.
 8.	Carefully insert the SD card into the SD card slot on your PC with moderate force until the spring latch catches.
-CAUTION
-The PC may not support SDXC Memory Cards. A message prompting you to format the SD card may appear. Doing so will erase all photos and videos on the SD card. This option is not recommended. Visit http://panasonic.net/avc/sdcard/information/SDXC.html for more assistance.
+
+**CAUTION : The PC may not support SDXC Memory Cards. A message prompting you to format the SD card may appear. Doing so will erase all photos and videos on the SD card. This option is not recommended. Visit http://panasonic.net/avc/sdcard/information/SDXC.html for more assistance.**
+
 9.	The SD card will appear as a drive on your PC.
 10.	Select “This PC” from the File Explorer.
 11.	Select the drive representing your SD card.
 12.	Select the “DCIM” folder to access your photos and videos.
 13.	Select the folder containing the photos or videos you wish to transfer to your PC.
-NOTE
-The camera will store each photo/video session in a folder with the date of the session as the folder title for easy identification.
+
+**NOTE : The camera will store each photo/video session in a folder with the date of the session as the folder title for easy identification.**
+
 14.	Drag and drop photos/videos to the desired location(s) on your PC.
 15.	When you are finished transferring your photos/videos, right click the drive representing your SD card and select “Eject” from the menu.
 16.	Gently push the card in until the spring latch clicks and the SD card pops out slightly.
